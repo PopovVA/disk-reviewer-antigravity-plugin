@@ -1,0 +1,18 @@
+{
+  "name": "disk-reviewer",
+  "displayName": "Disk Reviewer",
+  "version": "1.0.0",
+  "description": "Review-first, 100% local macOS disk audit for developers working with AI: inspect Xcode DerivedData, Simulators, Flutter/Gradle/npm caches, AI agent worktrees, and large files safely before opening Disk Reviewer for Trash-only cleanup.",
+  "author": {
+    "name": "Apis Systems LLC",
+    "url": "https://apissystems.dev"
+  },
+  "homepage": "https://diskreviewer.com",
+  "repository": "https://github.com/PopovVA/disk-reviewer-antigravity-plugin",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Audit my Mac's disk space and show what developer junk can be safely reclaimed",
+    "Find leftover AI agent worktrees, Xcode DerivedData, and package caches on this Mac",
+    "Find large files over 500 MB in my Home folder without touching protected data"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "disk-reviewer": {
+      "command": "bash",
+      "args": ["${PLUGIN_ROOT}/bin/run.sh"]
+    }
+  }
+}
