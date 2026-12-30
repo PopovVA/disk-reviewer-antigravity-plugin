@@ -28,4 +28,4 @@ Use this skill whenever the user wants to see what is taking up disk space on ma
 3. **Hand off to Disk Reviewer for cleanup:**
    - Do **not** run `rm -rf` on scanned caches/archives/worktrees unless the user explicitly rejects using Disk Reviewer and confirms the exact paths.
    - If the user asks to clean up or review in the app, call `open_disk_reviewer` with the relevant `section` (`developer-junk`, `large-files`, `caches`, or `scan`).
-   - If Disk Reviewer is not installed yet, `open_disk_reviewer` opens its Mac App Store listing (`https://apps.apple.com/us/app/disk-reviewer/id6793253430?mt=12&ct=antigravity-plugin`).
+   - If Disk Reviewer is not installed yet, `open_disk_reviewer` opens its Mac App Store listing (`https://apps.apple.com/app/apple-store/id6793253430?pt=129201965&ct=antigravity_plugin&mt=8`).

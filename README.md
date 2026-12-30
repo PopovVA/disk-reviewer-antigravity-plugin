@@ -45,7 +45,7 @@ git clone https://github.com/PopovVA/disk-reviewer-antigravity-plugin.git ~/.gem
 - **Review first, Trash-only:** This plugin never deletes files. Cleanup happens in **Disk Reviewer for macOS**, where you review every item and every removal goes to the macOS Trash.
 - **Pricing:**
   - Antigravity plugin: **Free**
-  - **Disk Reviewer for macOS** ([Mac App Store](https://apps.apple.com/us/app/disk-reviewer/id6793253430?mt=12&ct=antigravity-plugin)):
+  - **Disk Reviewer for macOS** ([Mac App Store](https://apps.apple.com/app/apple-store/id6793253430?pt=129201965&ct=antigravity_plugin&mt=8)):
     - **Free:** Smart Scan (Caches & Logs), Applications, Similar Photos, and AI Agent (with background notifications and menu bar readout)
     - **Pro ($4.99/year):** Developer Junk and Large Files
 
